@@ -1,0 +1,412 @@
+@import "tailwindcss";
+
+@theme {
+  --color-void: #050510;
+  --color-nebula: #792BFF;
+  --color-ion: #19BFFF;
+  --color-plasma: #D65BFF;
+  --font-display: "Unbounded", system-ui, -apple-system, sans-serif;
+  --font-sans: "Sora", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    background-color: #050510;
+    color: #ffffff;
+    font-family: "Sora", system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #050510;
+    color: #ffffff;
+    overflow-x: hidden;
+    min-height: 100vh;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: "Unbounded", system-ui, -apple-system, sans-serif;
+  }
+
+  :focus-visible {
+    outline: 2px solid #19BFFF;
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+}
+
+/* Deep-space nebula backdrop (seamless, zero grid lines) */
+.nebula-backdrop {
+  background-color: #050510;
+  background-image:
+    radial-gradient(65% 45% at 12% 8%, rgba(121, 43, 255, 0.22) 0%, transparent 68%),
+    radial-gradient(55% 45% at 88% 20%, rgba(25, 191, 255, 0.16) 0%, transparent 70%),
+    radial-gradient(55% 42% at 22% 58%, rgba(214, 91, 255, 0.09) 0%, transparent 72%),
+    radial-gradient(60% 48% at 80% 88%, rgba(121, 43, 255, 0.16) 0%, transparent 72%);
+}
+
+/* Refined obsidian panel: subtle hairline border without cookie-cutter heavy neon glow */
+.studio-panel {
+  position: relative;
+  background: linear-gradient(
+    165deg,
+    rgba(14, 16, 36, 0.82) 0%,
+    rgba(7, 8, 20, 0.94) 100%
+  );
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  box-shadow:
+    0 1px 0 0 rgba(255, 255, 255, 0.08) inset,
+    0 24px 60px -28px rgba(0, 0, 0, 0.95);
+  transition: border-color 0.28s ease, box-shadow 0.28s ease, transform 0.28s ease;
+}
+
+.studio-panel:hover {
+  border-color: rgba(25, 191, 255, 0.35);
+  box-shadow:
+    0 1px 0 0 rgba(255, 255, 255, 0.14) inset,
+    0 28px 68px -22px rgba(0, 0, 0, 0.98),
+    0 0 38px -18px rgba(25, 191, 255, 0.26);
+}
+
+.gradient-text {
+  background: linear-gradient(118deg, #ffffff 8%, #8be6ff 42%, #19BFFF 62%, #D65BFF 96%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.name-gradient {
+  background: linear-gradient(108deg, #D9F7FF 0%, #6CE4FF 34%, #19BFFF 64%, #D65BFF 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.cta-primary {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(112deg, #792BFF 0%, #5835EA 48%, #0B78AF 100%);
+  border: 1px solid rgba(25, 191, 255, 0.55);
+  box-shadow:
+    0 1px 0 0 rgba(255, 255, 255, 0.26) inset,
+    0 12px 32px -10px rgba(121, 43, 255, 0.65);
+}
+
+.cta-primary::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  transform: translateX(-120%) skewX(-18deg);
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.24), transparent);
+  transition: transform 0.65s ease;
+  pointer-events: none;
+}
+
+.cta-primary:hover::after {
+  transform: translateX(120%) skewX(-18deg);
+}
+
+.cta-primary:hover {
+  box-shadow:
+    0 1px 0 0 rgba(255, 255, 255, 0.36) inset,
+    0 16px 38px -8px rgba(121, 43, 255, 0.8),
+    0 0 30px -6px rgba(25, 191, 255, 0.55);
+}
+
+@keyframes orbitSpin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes planetSpin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes planetReverseSpin {
+  from { transform: rotate(360deg); }
+  to { transform: rotate(0deg); }
+}
+
+@keyframes floatPlanet {
+  0%, 100% { transform: translate3d(0, 0, 0); }
+  50% { transform: translate3d(0, -10px, 0); }
+}
+
+@keyframes floatSlow {
+  0%, 100% { transform: translate3d(0, 0, 0); opacity: 0.55; }
+  50% { transform: translate3d(0, -12px, 0); opacity: 0.95; }
+}
+
+@keyframes floatStation {
+  0%, 100% { transform: translate3d(0, 0, 0) rotate(-1deg); }
+  50% { transform: translate3d(7px, -9px, 0) rotate(2deg); }
+}
+
+@keyframes floatAstronaut {
+  0%, 100% { transform: translate3d(0, 0, 0) rotate(-2deg); }
+  50% { transform: translate3d(4px, -15px, 0) rotate(2.5deg); }
+}
+
+@keyframes astronautWave {
+  0%, 100% { transform: rotate(-10deg); }
+  25% { transform: rotate(16deg); }
+  50% { transform: rotate(-8deg); }
+  75% { transform: rotate(18deg); }
+}
+
+@keyframes hiBob {
+  0%, 100% { transform: translate3d(0, 0, 0) scale(0.96); opacity: 0.85; }
+  50% { transform: translate3d(0, -5px, 0) scale(1.04); opacity: 1; }
+}
+
+@keyframes beaconPulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.28; }
+}
+
+@keyframes thrusterPulse {
+  0%, 100% { opacity: 0.35; }
+  50% { opacity: 0.85; }
+}
+
+@keyframes pulseAura {
+  0%, 100% { transform: scale(1); opacity: 0.72; }
+  50% { transform: scale(1.08); opacity: 1; }
+}
+
+@keyframes nebulaDrift {
+  0%, 100% { transform: translate3d(0, 0, 0) scale(1); }
+  50% { transform: translate3d(18px, -14px, 0) scale(1.06); }
+}
+
+@keyframes scrollCue {
+  0%, 100% { transform: translateY(0); opacity: 0.55; }
+  50% { transform: translateY(7px); opacity: 1; }
+}
+
+@keyframes rocketAscend {
+  0% {
+    transform: translate3d(0, 48px, 0) scale(0.94);
+    opacity: 1;
+  }
+  32% {
+    transform: translate3d(0, 0, 0) scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: translate3d(0, -180px, 0) scale(0.86);
+    opacity: 0;
+  }
+}
+
+@keyframes introRingPulse {
+  0%, 100% {
+    transform: scale(0.92);
+    opacity: 0.25;
+  }
+  50% {
+    transform: scale(1.06);
+    opacity: 0.65;
+  }
+}
+
+@keyframes welcomeRise {
+  0% {
+    transform: translate3d(0, 8px, 0);
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes dishSweep {
+  0%, 100% {
+    transform: rotate(-16deg);
+  }
+  50% {
+    transform: rotate(16deg);
+  }
+}
+
+@keyframes signalWave {
+  0% {
+    transform: scale(0.72);
+    opacity: 0.9;
+  }
+  100% {
+    transform: scale(1.65);
+    opacity: 0;
+  }
+}
+
+@keyframes solarGlint {
+  0%, 100% {
+    transform: translateX(-28px);
+    opacity: 0.12;
+  }
+  50% {
+    transform: translateX(32px);
+    opacity: 0.55;
+  }
+}
+
+@keyframes ledStagger {
+  0%, 100% {
+    opacity: 0.28;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+@keyframes starTwinkle {
+  0%, 100% {
+    opacity: 0.25;
+  }
+  50% {
+    opacity: 0.95;
+  }
+}
+
+.orbit-glow-ring {
+  background: conic-gradient(
+    from 0deg,
+    transparent 0deg,
+    #792BFF 70deg,
+    #19BFFF 150deg,
+    #D65BFF 230deg,
+    transparent 310deg
+  );
+  animation: orbitSpin 5s linear infinite;
+  animation-play-state: paused;
+}
+
+.group:hover .orbit-glow-ring,
+.group:focus-within .orbit-glow-ring {
+  animation-play-state: running;
+}
+
+.animate-planet-spin {
+  animation: planetSpin 42s linear infinite;
+}
+
+.animate-planet-reverse-spin {
+  animation: planetReverseSpin 28s linear infinite;
+}
+
+.animate-float-planet {
+  animation: floatPlanet 6.5s ease-in-out infinite;
+}
+
+.animate-float-slow {
+  animation: floatSlow 4.8s ease-in-out infinite;
+}
+
+.animate-float-station {
+  animation: floatStation 6.2s ease-in-out infinite;
+}
+
+.animate-float-astronaut {
+  animation: floatAstronaut 4.6s ease-in-out infinite;
+}
+
+.animate-astronaut-wave {
+  animation: astronautWave 1.8s ease-in-out infinite;
+  will-change: transform;
+}
+
+.animate-hi-bob {
+  animation: hiBob 2.4s ease-in-out infinite;
+}
+
+.animate-beacon-pulse {
+  animation: beaconPulse 1.8s ease-in-out infinite;
+}
+
+.animate-thruster-pulse {
+  animation: thrusterPulse 1.4s ease-in-out infinite;
+}
+
+.animate-pulse-aura {
+  animation: pulseAura 4.5s ease-in-out infinite;
+}
+
+.animate-nebula-drift {
+  animation: nebulaDrift 14s ease-in-out infinite;
+}
+
+.animate-scroll-cue {
+  animation: scrollCue 2.2s ease-in-out infinite;
+}
+
+.animate-rocket-ascend {
+  animation: rocketAscend 1.45s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-intro-ring {
+  animation: introRingPulse 1.6s ease-in-out infinite;
+}
+
+.animate-welcome-rise {
+  animation: welcomeRise 0.45s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-dish-sweep {
+  animation: dishSweep 3.8s ease-in-out infinite;
+  will-change: transform;
+}
+
+.animate-signal-wave {
+  animation: signalWave 2.1s cubic-bezier(0.2, 0.65, 0.35, 1) infinite;
+  will-change: transform, opacity;
+}
+
+.animate-signal-wave-delay {
+  animation: signalWave 2.1s cubic-bezier(0.2, 0.65, 0.35, 1) 1.05s infinite;
+  will-change: transform, opacity;
+}
+
+.animate-solar-glint {
+  animation: solarGlint 3.6s ease-in-out infinite;
+}
+
+.animate-led-stagger {
+  animation: ledStagger 1.6s ease-in-out infinite;
+}
+
+.animate-star-twinkle {
+  animation: starTwinkle 2.8s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .orbit-glow-ring,
+  .animate-planet-spin,
+  .animate-planet-reverse-spin,
+  .animate-float-planet,
+  .animate-float-slow,
+  .animate-float-station,
+  .animate-float-astronaut,
+  .animate-astronaut-wave,
+  .animate-hi-bob,
+  .animate-beacon-pulse,
+  .animate-thruster-pulse,
+  .animate-pulse-aura,
+  .animate-nebula-drift,
+  .animate-scroll-cue,
+  .animate-rocket-ascend,
+  .animate-intro-ring,
+  .animate-welcome-rise,
+  .animate-dish-sweep,
+  .animate-signal-wave,
+  .animate-signal-wave-delay,
+  .animate-solar-glint,
+  .animate-led-stagger,
+  .animate-star-twinkle {
+    animation: none;
+  }
+}

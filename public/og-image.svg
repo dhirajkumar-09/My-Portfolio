@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#050510" />
+  <circle cx="240" cy="140" r="260" fill="#792BFF" fill-opacity="0.22" />
+  <circle cx="980" cy="480" r="290" fill="#19BFFF" fill-opacity="0.18" />
+  <circle cx="920" cy="210" r="95" fill="url(#planet)" />
+  <ellipse cx="920" cy="210" rx="165" ry="38" transform="rotate(-18 920 210)" stroke="#19BFFF" stroke-width="3" stroke-opacity="0.7" />
+  <circle cx="140" cy="120" r="2" fill="#FFFFFF" />
+  <circle cx="380" cy="95" r="2.5" fill="#19BFFF" />
+  <circle cx="620" cy="140" r="1.8" fill="#D65BFF" />
+  <circle cx="1050" cy="90" r="2" fill="#FFFFFF" />
+  <circle cx="520" cy="520" r="2" fill="#19BFFF" />
+  <text x="90" y="235" fill="#19BFFF" font-family="sans-serif" font-size="22" font-weight="600" letter-spacing="4">MISSION PORTFOLIO</text>
+  <text x="90" y="315" fill="#FFFFFF" font-family="sans-serif" font-size="68" font-weight="700">Dhiraj Kumar</text>
+  <text x="90" y="378" fill="#D5DCFF" font-family="sans-serif" font-size="28">Exploring the universe of code, one project at a time.</text>
+  <text x="90" y="438" fill="#D65BFF" font-family="sans-serif" font-size="22">Computer Science Student | Aspiring SDE | Open Source Contributor</text>
+  <defs>
+    <radialGradient id="planet" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(888 175) rotate(50) scale(135)">
+      <stop stop-color="#19BFFF" />
+      <stop offset="0.55" stop-color="#792BFF" />
+      <stop offset="1" stop-color="#0B0924" />
+    </radialGradient>
+  </defs>
+</svg>

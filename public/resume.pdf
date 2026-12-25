@@ -1,0 +1,94 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1526 >>
+stream
+BT
+/F1 11 Tf
+54 750 Td
+16 TL
+/F2 18 Tf
+(DHIRAJ KUMAR) Tj
+T*
+/F1 10.5 Tf
+(Computer Science Student | Aspiring SDE | Open Source Contributor) Tj
+T*
+(Email: dhirajku00021@gmail.com | GitHub: github.com/dhirajkumar-09) Tj
+T*
+(LinkedIn: linkedin.com/in/dhiraj-kumar-01b185350 | LeetCode: leetcode.com/u/dhirajku0023) Tj
+T*
+(--------------------------------------------------------------------------) Tj
+T*
+([PLACEHOLDER RESUME PDF - Replace public/resume.pdf with your final resume]) Tj
+T*
+(--------------------------------------------------------------------------) Tj
+T*
+(EDUCATION) Tj
+T*
+(B.Tech CSE \(IoT\) - Bakhtiyarpur College of Engineering \(2025-2029\)) Tj
+T*
+(Member of Bytes.io Coding Club) Tj
+T*
+() Tj
+T*
+(TECHNICAL EQUIPMENT) Tj
+T*
+(Languages: C, Java, Python, JavaScript) Tj
+T*
+(Web: React, HTML, CSS, Tailwind CSS) Tj
+T*
+(Tools: Git, GitHub, Firebase, VS Code) Tj
+T*
+(Core: Data Structures and Algorithms) Tj
+T*
+() Tj
+T*
+(PROJECTS) Tj
+T*
+(1. Darpan Sathi - Student wellness platform \(React, Tailwind, Node.js, Firebase, Gemini API\)) Tj
+T*
+(2. ATS Fraud Detector - Detects hidden text in PDF resumes \(Next.js, FastAPI\)) Tj
+T*
+(3. TaskFlow - Real-time collaborative Kanban board \(React, Node.js, MongoDB, Socket.io\)) Tj
+T*
+(4. EventCraft AI - AI planner for Indian celebrations \(React, Express, Gemini API\)) Tj
+T*
+() Tj
+T*
+(OPEN SOURCE) Tj
+T*
+(Kharagpur Winter of Code 2026 contributor - 22 merged PRs as of December 2026) Tj
+T*
+(\(AI-dev-assistant: 10, Truxify: 8, KWoC-Frontend: 3, AuralisOS: 1\)) Tj
+T*
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000001828 00000 n 
+0000001898 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+1973
+%%EOF
