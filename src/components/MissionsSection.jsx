@@ -62,16 +62,21 @@ function MissionCard({ project, index, shouldReduceMotion }) {
         <div
           style={{
             backgroundImage:
-              'radial-gradient(300px circle at var(--mx, 50%) var(--my, 20%), rgba(25, 191, 255, 0.12), transparent 65%)',
+              'radial-gradient(320px circle at var(--mx, 50%) var(--my, 20%), rgba(25, 191, 255, 0.14), transparent 65%), linear-gradient(125deg, rgba(255,255,255,0.03) 0%, transparent 45%, rgba(214,91,255,0.04) 100%)',
           }}
           className="relative flex h-full flex-col overflow-hidden rounded-[calc(1rem-1.5px)] border border-white/10 bg-[#07091B] shadow-[0_1px_0_0_rgba(255,255,255,0.1)_inset]"
         >
           {/* Minimal browser window bar + real first-page screenshot */}
           <div className="flex items-center justify-between gap-3 border-b border-white/[0.07] bg-[#090B20] px-4 py-2.5">
-            <div className="flex items-center gap-1.5" aria-hidden="true">
-              <span className="h-2 w-2 rounded-full bg-white/20 transition-colors group-hover:bg-[#D65BFF]/80" />
-              <span className="h-2 w-2 rounded-full bg-white/20 transition-colors group-hover:bg-[#792BFF]/85" />
-              <span className="h-2 w-2 rounded-full bg-white/20 transition-colors group-hover:bg-[#19BFFF]/85" />
+            <div className="flex items-center gap-2" aria-hidden="true">
+              <div className="flex items-center gap-1.5">
+                <span className="h-2 w-2 rounded-full bg-white/20 transition-colors group-hover:bg-[#D65BFF]/80" />
+                <span className="h-2 w-2 rounded-full bg-white/20 transition-colors group-hover:bg-[#792BFF]/85" />
+                <span className="h-2 w-2 rounded-full bg-white/20 transition-colors group-hover:bg-[#19BFFF]/85" />
+              </div>
+              <span className="font-mono text-[10px] font-semibold text-[#7CE0FF]/75">
+                0{index + 1}
+              </span>
             </div>
             <span className="truncate font-mono text-[11px] text-[#98A4CC]">
               {displayUrl}

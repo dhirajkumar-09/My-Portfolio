@@ -1,5 +1,7 @@
 import { LazyMotion, MotionConfig, domAnimation } from 'framer-motion';
 import FlightPathProgress from './FlightPathProgress';
+import CosmicCursor from './CosmicCursor';
+import MissionGuide from './MissionGuide';
 import ExplorerSection from './ExplorerSection';
 import EquipmentSection from './EquipmentSection';
 import MissionsSection from './MissionsSection';
@@ -11,6 +13,7 @@ export default function AnimatedSections() {
   return (
     <LazyMotion features={domAnimation} strict>
       <MotionConfig reducedMotion="user">
+        <CosmicCursor />
         <FlightPathProgress />
         <ExplorerSection />
         <EquipmentSection />
@@ -18,6 +21,7 @@ export default function AnimatedSections() {
         <CommunitySection />
         <DestinationsSection />
         <MissionControlSection />
+        <MissionGuide />
       </MotionConfig>
     </LazyMotion>
   );
